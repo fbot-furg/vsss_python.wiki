@@ -36,10 +36,10 @@ cd vsss_docker
 Agora é necessário construir as imagens do Docker. Essa etapa é feita apenas uma vez, uma vez que temos as imagens *buildadas*. Só precisamos executar os *containers*. Essa etapa só precisa ser repetida se houver alguma alteração nos arquivos `Dockerfile` ou `constants.json`. 
 
 Temos dois arquivos de *build*: 
-`build.sh` onde é feita e instalação do [[ssl-vision]] e [[Referee]].
-`buildFira.sh` onde é feita e instalação do [[FIRASim]] e [[Referee]].
+`build.sh` onde é feita e instalação do [SSL-VISION](https://github.com/RoboCup-SSL/ssl-vision) e [VSSReferee](https://github.com/VSSSLeague/VSSReferee).
+`buildFira.sh` onde é feita e instalação do [FiraSim](https://github.com/VSSSLeague/FIRASim) e [VSSReferee](https://github.com/VSSSLeague/VSSReferee).
 
-**Para esse tutorial, apenas o [[FIRASim]] e [[Referee]] são necessários**
+**Para esse tutorial, apenas o [FiraSim](https://github.com/VSSSLeague/FIRASim) e [VSSReferee](https://github.com/VSSSLeague/VSSReferee) são necessários**
 
  - Para *buildar* a imagem, digite o seguinte comando (lembrando que precisamos *buildar* a imagem apenas uma vez):
 ```bash
