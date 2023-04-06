@@ -1,5 +1,4 @@
-# Getting started 
-### Dependencias
+## Dependencias
 - Ubuntu (Ultima versão se possivel)
 - Git [Como instalar Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - Docker Engine - [Como instalar Docker](https://docs.docker.com/engine/install/ubuntu/)
